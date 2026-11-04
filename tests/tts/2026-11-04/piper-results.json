@@ -1,0 +1,67 @@
+{
+  "generated_at": "2026-11-04T12:39:29.248209+00:00",
+  "engine": "Piper via Wyoming",
+  "port": 10200,
+  "tests": [
+    {
+      "id": "tts01_stress",
+      "text": "Здравствуйте. Я Гладос. Голосовой модуль работает. Система начала проверку кабелей и датчиков. Через минуту вам позвонит инженер.",
+      "file": "tts01_stress.wav",
+      "status": "OK",
+      "sample_rate_hz": 22050,
+      "audio_seconds": 9.427,
+      "total_seconds": 3.25,
+      "first_audio_seconds": 2.157,
+      "rtf": 0.345,
+      "audio_bytes": 415744
+    },
+    {
+      "id": "tts02_homographs",
+      "text": "На двери висит старый замок. Из окна замка виден сад. Я плачу за электричество, но иногда плачу от боли.",
+      "file": "tts02_homographs.wav",
+      "status": "OK",
+      "sample_rate_hz": 22050,
+      "audio_seconds": 8.371,
+      "total_seconds": 1.083,
+      "first_audio_seconds": 0.263,
+      "rtf": 0.129,
+      "audio_bytes": 369152
+    },
+    {
+      "id": "tts03_numbers",
+      "text": "Сейчас 22:35. В кабинете 22 градуса. Температура воды в бассейне 28,5 градуса, влажность 47 процентов.",
+      "file": "tts03_numbers.wav",
+      "status": "OK",
+      "sample_rate_hz": 22050,
+      "audio_seconds": 10.82,
+      "total_seconds": 1.378,
+      "first_audio_seconds": 0.309,
+      "rtf": 0.127,
+      "audio_bytes": 477184
+    },
+    {
+      "id": "tts04_intonation",
+      "text": "Включить свет в кабинете? Нет, не включай. Пожалуйста, выключи свет в гостиной. В спальне освещение уже выключено!",
+      "file": "tts04_intonation.wav",
+      "status": "OK",
+      "sample_rate_hz": 22050,
+      "audio_seconds": 8.916,
+      "total_seconds": 1.152,
+      "first_audio_seconds": 0.221,
+      "rtf": 0.129,
+      "audio_bytes": 393216
+    },
+    {
+      "id": "tts05_assistant",
+      "text": "Гладос проверила соединение Wi-Fi с Home Assistant. Сетевое хранилище NAS доступно, но датчик на третьем этаже не отвечает. Я сообщу вам, когда связь восстановится.",
+      "file": "tts05_assistant.wav",
+      "status": "OK",
+      "sample_rate_hz": 22050,
+      "audio_seconds": 13.108,
+      "total_seconds": 1.642,
+      "first_audio_seconds": 0.442,
+      "rtf": 0.125,
+      "audio_bytes": 578048
+    }
+  ]
+}

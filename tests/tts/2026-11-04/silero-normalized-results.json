@@ -1,0 +1,82 @@
+{
+  "suite": "Silero TTS follow-up: manually normalized Russian input",
+  "date": "2026-11-04T17:00:02.287731+03:00",
+  "model": "/home/glados/glados-data/tts/silero/v5_6_ru.pt",
+  "sample_rate": 48000,
+  "threads": 4,
+  "torch": "2.9.1+cpu",
+  "model_load_seconds": 3.588,
+  "notes": [
+    "Original raw-text baseline remains in silero-results-2026-11-04 and is not overwritten.",
+    "Text replacement is manually prepared for a controlled experiment, NOT a production number normalizer.",
+    "TTS-only transliterations retain the semantic content but need listening verification."
+  ],
+  "results": [
+    {
+      "voice": "xenia",
+      "test": "name",
+      "original_text": "Здравствуйте. Я Гладос. Голосовой модуль работает.",
+      "tts_text": "Здравствуйте. Я Гл+адос. Голосовой модуль работает.",
+      "filename": "xenia_name_normalized.wav",
+      "seconds_synthesis": 1.526,
+      "seconds_audio": 4.3,
+      "rtf": 0.355,
+      "status": "ok"
+    },
+    {
+      "voice": "xenia",
+      "test": "numbers",
+      "original_text": "Сейчас 22:35. В кабинете 22 градуса. Температура воды в бассейне 28,5 градуса, влажность 47 процентов.",
+      "tts_text": "Сейчас двадцать два часа тридцать пять минут. В кабинете двадцать два градуса. Температура воды в бассейне двадцать восемь с половиной градусов, влажность сорок семь процентов.",
+      "filename": "xenia_numbers_normalized.wav",
+      "seconds_synthesis": 0.542,
+      "seconds_audio": 9.488,
+      "rtf": 0.0571,
+      "status": "ok"
+    },
+    {
+      "voice": "xenia",
+      "test": "english_terms",
+      "original_text": "Гладос проверила соединение Wi-Fi с Home Assistant. Сетевое хранилище NAS доступно, но датчик на третьем этаже не отвечает. Я сообщу вам, когда связь восстановится.",
+      "tts_text": "Гл+адос проверила соединение вай-фай с Хоум Ассистент. Сетевое хранилище эн-эй-эс доступно, но датчик на третьем этаже не отвечает. Я сообщу вам, когда связь восстановится.",
+      "filename": "xenia_english_terms_normalized.wav",
+      "seconds_synthesis": 0.56,
+      "seconds_audio": 10.713,
+      "rtf": 0.0523,
+      "status": "ok"
+    },
+    {
+      "voice": "kseniya",
+      "test": "name",
+      "original_text": "Здравствуйте. Я Гладос. Голосовой модуль работает.",
+      "tts_text": "Здравствуйте. Я Гл+адос. Голосовой модуль работает.",
+      "filename": "kseniya_name_normalized.wav",
+      "seconds_synthesis": 0.237,
+      "seconds_audio": 4.675,
+      "rtf": 0.0507,
+      "status": "ok"
+    },
+    {
+      "voice": "kseniya",
+      "test": "numbers",
+      "original_text": "Сейчас 22:35. В кабинете 22 градуса. Температура воды в бассейне 28,5 градуса, влажность 47 процентов.",
+      "tts_text": "Сейчас двадцать два часа тридцать пять минут. В кабинете двадцать два градуса. Температура воды в бассейне двадцать восемь с половиной градусов, влажность сорок семь процентов.",
+      "filename": "kseniya_numbers_normalized.wav",
+      "seconds_synthesis": 0.57,
+      "seconds_audio": 10.975,
+      "rtf": 0.0519,
+      "status": "ok"
+    },
+    {
+      "voice": "kseniya",
+      "test": "english_terms",
+      "original_text": "Гладос проверила соединение Wi-Fi с Home Assistant. Сетевое хранилище NAS доступно, но датчик на третьем этаже не отвечает. Я сообщу вам, когда связь восстановится.",
+      "tts_text": "Гл+адос проверила соединение вай-фай с Хоум Ассистент. Сетевое хранилище эн-эй-эс доступно, но датчик на третьем этаже не отвечает. Я сообщу вам, когда связь восстановится.",
+      "filename": "kseniya_english_terms_normalized.wav",
+      "seconds_synthesis": 0.635,
+      "seconds_audio": 12.113,
+      "rtf": 0.0524,
+      "status": "ok"
+    }
+  ]
+}
