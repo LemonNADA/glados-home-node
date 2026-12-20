@@ -1,0 +1,62 @@
+# Python: bytecode, caches and local virtual environments
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+
+# Local environment variables and credentials
+.env
+.env.*
+!.env.example
+!.env.*.example
+secrets.yaml
+secrets.yml
+*.local.yaml
+*.local.yml
+
+# Private keys and credential containers
+id_rsa
+id_ed25519
+id_ecdsa
+id_dsa
+*.key
+*.ppk
+*.p12
+*.pfx
+privkey.pem
+private-key.pem
+*.private.pem
+
+# ESPHome build files and local device state
+.esphome/
+
+# Home Assistant private runtime data
+.storage/
+.cloud/
+home-assistant_v2.db
+home-assistant_v2.db-*
+home-assistant.log
+home-assistant.log.*
+
+# Local backups and private working materials
+/backups/
+/private/
+/ai-node/backups/
+/ai-node/private/
+/home-core/backups/
+/home-core/private/
+/potato/private/
+rootfs.tar.gz
+bootfs.tar.gz
+
+# STT: private source recordings and their converted WAV files
+# The November 4 STT report requires an owner decision before publishing them.
+/tests/stt/*.m4a
+/tests/stt/*.wav
+
+# Operating system temporary files
+.DS_Store
+Thumbs.db
+Desktop.ini
